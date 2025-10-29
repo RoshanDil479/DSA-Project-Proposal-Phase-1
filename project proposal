@@ -1,0 +1,48 @@
+# Web Crawler 
+
+
+|k24-2537|Roshan Dil|
+|K24-2520|Mirha Siddiqui|
+
+## Introduction
+The Web Crawler project aims to simulate how search engines explore and index web pages. Starting from a given URL the crawler automatically visits links found within that page, explores connected pages, and builds a graph of the site’s link structure. The main goal is to demonstrate the use of core Data Structures and Algorithms (DSA) specifically graphs, queues, hash tables, and string manipulation in solving a real-world problem. The crawler will extract store, and analyze web links up to a specified depth providing insights into how websites are interconnected.
+
+## Description
+*The program will take a starting URL as input.
+
+*It will download the HTML content of the page using an HTTP request.
+
+*The crawler will extract all hyperlinks (<a href="...">) from the HTML.
+
+*It will use a Breadth-First Search (BFS) approach to explore internal links up to a certain depth.
+
+*A hash set will store visited URLs to prevent duplicates and infinite loops.
+
+*The graph structure will represent the relationship between pages (nodes = URLs, edges = links).
+
+*Finally, the program will display statistics such as the number of unique and duplicate links, and optionally export the site graph.
+
+## Data Structures that will be used
+Queue 
+Used to manage pages to crawl using the Breadth-First Search (BFS) approach.
+It stores URLs waiting to be visited and ensures pages are explored level by level.
+
+Stack 
+Used if implementing a Depth-First Search (DFS) version of the crawler.
+It serves as an alternative to the queue for exploring links in a depth-first manner.
+
+Hash Set
+Used to keep track of visited URLs.
+Prevents revisiting the same pages, avoiding infinite loops and redundant processing.
+
+Graph (Adjacency List) 
+Represents the website’s link structure.
+Each page (URL) is treated as a node, and all links from that page are stored as edges to other nodes.
+
+String / Regex 
+Used to extract hyperlinks from the HTML content.
+Helps in finding and cleaning all <a href="..."> links efficiently.
+
+Vector / Dynamic Array 
+Used for storing and iterating over lists of links or nodes during traversal.
+Provides dynamic memory handling for link lists and adjacency lists.
